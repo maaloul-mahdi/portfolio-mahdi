@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<!-- theme sombre -->
+<html lang="fr" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stages et expériences | Mahdi Maaloul</title>
+  <meta name="description" content="Stages et expériences de Mahdi Maaloul : stage de fin d'études IRIS BOT chez Vitalyst, stages d'été chez Clinisys et SIZEN, expérience associative à l'AIESEC et projets entrepreneuriaux.">
+
+  <!-- bootstrap -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous">
+
+  <!-- mon css (toujours apres bootstrap) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- lien pour aller au contenu (clavier) -->
+  <a class="aller-contenu" href="#contenu">Aller au contenu principal</a>
+
+  <!-- navbar -->
+  <header>
+    <nav class="navbar navbar-expand-xl sticky-top menu-noir" data-bs-theme="dark" aria-label="Navigation principale">
+      <div class="container-xl">
+
+        <a class="navbar-brand nom-site" href="index.html">
+          <span class="signe-vert" aria-hidden="true">&gt;_</span> Mahdi Maaloul
+        </a>
+
+        <!-- bouton menu mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+          aria-expanded="false" aria-label="Afficher ou masquer le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- liens -->
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-xl-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="stages.html">Stages</a></li>
+            <li class="nav-item"><a class="nav-link" href="evenements.html">Événements</a></li>
+            <li class="nav-item"><a class="nav-link" href="matieres.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+            <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage IIT</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+
+    <!-- titre de la page -->
+    <section class="debut-page" aria-labelledby="titre-page">
+      <div class="container-xl">
+        <p class="mini-titre-vert mb-2">// stages</p>
+        <h1 id="titre-page" class="gros-titre">Stages et expériences</h1>
+        <p class="txt-debut">Mes stages, mon expérience associative et mes projets entrepreneuriaux.</p>
+      </div>
+    </section>
+
+    <!-- mes stages -->
+    <section class="bloc pt-0" aria-labelledby="titre-stages">
+      <div class="container-xl">
+        <p class="mini-titre-vert mb-2">// stages réalisés</p>
+        <h2 id="titre-stages" class="titre-trait">Stages</h2>
+
+        <div class="row g-4">
+
+          <!-- stage iris bot -->
+          <div class="col-12">
+            <article class="card carte-noire">
+              <div class="card-body">
+                <p class="txt-vert">stage de fin d'études (licence)</p>
+                <h3 class="card-title h5">IRIS BOT</h3>
+                <p class="card-text mb-3">Chatbot IA (RAG) pour l'IIT</p>
+                <div class="row g-4">
+                  <div class="col-md-5">
+                    <dl class="liste-details">
+                      <dt>Entreprise</dt>
+                      <dd>Vitalyst</dd>
+                      <dt>Lieu</dt>
+                      <dd>Sfax, Tunisie</dd>
+                      <dt>Dates</dt>
+                      <dd>Mai – Août 2026</dd>
+                      <dt>Durée</dt>
+                      <dd>4 mois</dd>
+                      <dt>Objectif</dt>
+                      <dd>Concevoir et développer un chatbot intelligent basé sur la RAG, capable de répondre aux questions sur l'IIT.</dd>
+                    </dl>
+                  </div>
+                  <div class="col-md-7">
+                    <dl class="liste-details">
+                      <dt>Réalisations</dt>
+                      <dd>
+                        <ul class="mb-0 ps-3">
+                          <li>Conception d'un chatbot RAG répondant aux étudiants à partir d'une base de connaissances (réponses en streaming).</li>
+                          <li>Tableau de bord analytique : volume de conversations, questions fréquentes, activité par heure, langues.</li>
+                          <li>Sécurisation : authentification JWT, gestion des rôles, limitation de débit.</li>
+                        </ul>
+                      </dd>
+                      <dt>Technologies</dt>
+                      <dd>
+                        <ul class="d-flex flex-wrap gap-2 list-unstyled mb-0">
+                          <li class="badge-vert">FastAPI</li>
+                          <li class="badge-vert">PocketBase</li>
+                          <li class="badge-vert">ChromaDB</li>
+                          <li class="badge-vert">Google Gemini</li>
+                          <li class="badge-vert">React</li>
+                          <li class="badge-vert">Mantine</li>
+                          <li class="badge-vert">Vite</li>
+                          <li class="badge-vert">TypeScript</li>
+                          <li class="badge-vert">Docker</li>
+                          <li class="badge-vert">Nginx</li>
+                          <li class="badge-vert">Git</li>
+                        </ul>
+                      </dd>
+                    </dl>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- stage clinisys -->
+          <div class="col-lg-6">
+            <article class="card carte-noire h-100">
+              <div class="card-body">
+                <p class="txt-vert">stage d'été // 2ème année</p>
+                <h3 class="card-title h5">Clinisys</h3>
+                <p class="card-text mb-3">Système d'information hospitalier</p>
+                <dl class="liste-details">
+                  <dt>Lieu</dt>
+                  <dd>Sfax, Tunisie</dd>
+                  <dt>Période</dt>
+                  <dd>Été 2025</dd>
+                  <dt>Durée</dt>
+                  <dd>1 mois</dd>
+                  <dt>Objectif</dt>
+                  <dd>Découvrir l'administration de bases de données en entreprise : création, manipulation et exploitation des données avec SQL Server, Talend et Power BI.</dd>
+                  <dt>Sujet du stage</dt>
+                  <dd>Administration de bases de données</dd>
+                  <dt>Tâches</dt>
+                  <dd>Création et manipulation de bases de données</dd>
+                  <dt>Technologies</dt>
+                  <dd>
+                    <ul class="d-flex flex-wrap gap-2 list-unstyled mb-0">
+                      <li class="badge-vert">SSMS</li>
+                      <li class="badge-vert">SQL</li>
+                      <li class="badge-vert">Power BI</li>
+                      <li class="badge-vert">Talend</li>
+                    </ul>
+                  </dd>
+                </dl>
+              </div>
+            </article>
+          </div>
+
+          <!-- stage sizen -->
+          <div class="col-lg-6">
+            <article class="card carte-noire h-100">
+              <div class="card-body">
+                <p class="txt-vert">stage d'été // 1ère année</p>
+                <h3 class="card-title h5">SIZEN</h3>
+                <p class="card-text mb-3">Réparation de PC et de composants GPS</p>
+                <dl class="liste-details">
+                  <dt>Lieu</dt>
+                  <dd>Sfax, Tunisie</dd>
+                  <dt>Période</dt>
+                  <dd>Été 2024</dd>
+                  <dt>Durée</dt>
+                  <dd>1 mois</dd>
+                  <dt>Objectif</dt>
+                  <dd>Acquérir une première expérience en entreprise à travers le diagnostic et la réparation de PC et de composants GPS.</dd>
+                </dl>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- associatif et projets perso -->
+    <section class="bloc fond-sombre" aria-labelledby="titre-associatif">
+      <div class="container-xl">
+        <p class="mini-titre-vert mb-2">// associatif &amp; entrepreneurial</p>
+        <h2 id="titre-associatif" class="titre-trait">Expérience associative et entrepreneuriale</h2>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+
+          <!-- aiesec -->
+          <div class="col">
+            <article class="card carte-noire h-100">
+              <div class="card-body">
+                <p class="txt-vert">2024 // club</p>
+                <h3 class="card-title h5">Club AIESEC</h3>
+                <p class="card-text mb-3">Accompagnement d'étudiants dans le cadre d'échanges internationaux</p>
+                <dl class="liste-details">
+                  <dt>Rôle</dt>
+                  <dd>Membre du club (IGV)</dd>
+                </dl>
+              </div>
+            </article>
+          </div>
+
+          <!-- ma marque -->
+          <div class="col">
+            <article class="card carte-noire h-100">
+              <div class="card-body">
+                <p class="txt-vert">entrepreneuriat // marque</p>
+                <h3 class="card-title h5">ZQYZ-WRK</h3>
+                <p class="card-text mb-0">Fondateur : création et lancement de ma propre marque de streetwear pour adolescents.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- boutique shopify -->
+          <div class="col">
+            <article class="card carte-noire h-100">
+              <div class="card-body">
+                <p class="txt-vert">entrepreneuriat // e-commerce</p>
+                <h3 class="card-title h5">Boutique Shopify</h3>
+                <p class="card-text mb-0">Création et gestion d'une boutique en ligne Shopify de déguisements d'animaux pour Halloween.</p>
+              </div>
+            </article>
+          </div>
+
+          <!-- site myschool -->
+          <div class="col">
+            <article class="card carte-noire h-100">
+              <div class="card-body">
+                <p class="txt-vert">entrepreneuriat // site web</p>
+                <h3 class="card-title h5">MYSCHOOL</h3>
+                <p class="card-text mb-0">Création d'un site web de vente de fournitures scolaires destiné aux écoles privées.</p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer class="bas-page">
+    <div class="container-xl">
+      <div class="row align-items-center gy-2">
+        <div class="col-md-6">
+          <p class="mb-0"><strong>Mahdi Maaloul</strong> · Sfax, Tunisie · 2026</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a href="https://www.linkedin.com/in/mahdi-maaloul-049921390"
+            target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- js de bootstrap -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

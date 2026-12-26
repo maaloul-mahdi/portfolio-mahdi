@@ -1,0 +1,742 @@
+/* style du portfolio (a charger apres bootstrap) */
+
+/* couleurs du theme */
+:root {
+  --fond-noir: #101114;
+  --fond-gris: #1D2026;
+  --vert: #B6FF3B;
+  --vert-clair: #C9FF6B; /* survol des boutons */
+  --vert-fonce: #A4EB2A; /* bouton cliqué */
+  --txt-blanc: #F5F5F5;
+  --txt-gris: #A8AEB8;
+  --bordure: #2C313A;
+  --txt-noir: #101114; /* texte sur les boutons verts */
+
+  /* polices */
+  --police: "Segoe UI", Tahoma, Helvetica, Arial, sans-serif;
+  --police-code: Consolas, "Courier New", monospace;
+
+  --arrondi: 0.75rem;
+  --vitesse: 0.2s ease;
+}
+
+/* on change les couleurs de bootstrap */
+[data-bs-theme="dark"] {
+  --bs-body-bg: var(--fond-noir);
+  --bs-body-bg-rgb: 16, 17, 20;
+  --bs-body-color: var(--txt-blanc);
+  --bs-body-color-rgb: 245, 245, 245;
+  --bs-body-font-family: var(--police);
+  --bs-secondary-color: var(--txt-gris);
+  --bs-tertiary-bg: var(--fond-gris);
+  --bs-secondary-bg: var(--fond-gris);
+  --bs-border-color: var(--bordure);
+  --bs-heading-color: var(--txt-blanc);
+  --bs-link-color: var(--vert);
+  --bs-link-color-rgb: 182, 255, 59;
+  --bs-link-hover-color: var(--vert-clair);
+  --bs-link-hover-color-rgb: 201, 255, 107;
+}
+
+body {
+  background-color: var(--fond-noir);
+  color: var(--txt-blanc);
+  font-family: var(--police);
+  line-height: 1.65;
+}
+
+/* general */
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+a {
+  transition: color var(--vitesse);
+}
+
+/* contour vert quand on navigue au clavier */
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+.nav-link:focus-visible {
+  outline: 2px solid var(--vert);
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
+/* texte sélectionné */
+::selection {
+  background-color: var(--vert);
+  color: var(--txt-noir);
+}
+
+/* lien caché, visible avec tab */
+.aller-contenu {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 2000;
+  padding: 0.6rem 1rem;
+  background-color: var(--vert);
+  color: var(--txt-noir);
+  font-weight: 600;
+  border-radius: 0.4rem;
+  text-decoration: none;
+}
+
+.aller-contenu:focus {
+  top: 1rem;
+}
+
+/* titres */
+
+/* petit texte vert au dessus des titres */
+.mini-titre-vert {
+  font-family: var(--police-code);
+  font-size: 0.9rem;
+  color: var(--vert);
+  letter-spacing: 0.04em;
+}
+
+/* titre avec un trait vert */
+.titre-trait {
+  font-size: 1.9rem;
+  margin-bottom: 2rem;
+}
+
+.titre-trait::after {
+  content: "";
+  display: block;
+  width: 3rem;
+  height: 3px;
+  margin-top: 0.75rem;
+  background-color: var(--vert);
+  border-radius: 2px;
+}
+
+/* --- navbar --- */
+.navbar.menu-noir {
+  --bs-navbar-color: var(--txt-gris);
+  --bs-navbar-hover-color: var(--vert);
+  --bs-navbar-active-color: var(--vert);
+  --bs-navbar-brand-color: var(--txt-blanc);
+  --bs-navbar-brand-hover-color: var(--vert);
+  --bs-navbar-toggler-border-color: var(--bordure);
+  background-color: var(--fond-noir);
+  border-bottom: 1px solid var(--bordure);
+  padding-top: 0.6rem;
+  padding-bottom: 0.6rem;
+}
+
+.nom-site {
+  font-family: var(--police-code);
+  font-weight: 700;
+}
+
+.signe-vert {
+  color: var(--vert);
+}
+
+.menu-noir .nav-link {
+  font-size: 0.95rem;
+  border-bottom: 2px solid transparent;
+  transition: color var(--vitesse), border-color var(--vitesse);
+}
+
+/* page active */
+.menu-noir .nav-link.active {
+  color: var(--vert);
+  border-bottom-color: var(--vert);
+  font-weight: 600;
+}
+
+/* bouton menu mobile */
+.menu-noir .navbar-toggler {
+  border: 1px solid var(--bordure);
+}
+
+/* enleve l'ombre de bootstrap */
+.menu-noir .navbar-toggler:focus,
+.menu-noir .navbar-toggler:active {
+  box-shadow: none;
+}
+
+.menu-noir .navbar-toggler:focus-visible {
+  outline: 1px solid var(--vert);
+  outline-offset: 2px;
+}
+
+/* les 3 traits du bouton */
+.menu-noir .navbar-toggler-icon {
+  --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23F5F5F5' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* menu ouvert sur mobile */
+@media only screen and (max-width: 1199px) {
+  .menu-noir .navbar-collapse {
+    margin-top: 0.75rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    background-color: var(--fond-noir);
+    border-top: 1px solid var(--bordure);
+  }
+
+  .menu-noir .nav-link {
+    padding: 0.75rem 0.75rem;
+    font-size: 1rem;
+    border-bottom-width: 0;
+    border-left: 3px solid transparent;
+  }
+
+  .menu-noir .nav-link.active {
+    border-left-color: var(--vert);
+    background-color: rgba(182, 255, 59, 0.08);
+  }
+}
+
+/* --- boutons --- */
+
+/* bouton vert */
+.btn-vert {
+  --bs-btn-color: var(--txt-noir);
+  --bs-btn-bg: var(--vert);
+  --bs-btn-border-color: var(--vert);
+  --bs-btn-hover-color: var(--txt-noir);
+  --bs-btn-hover-bg: var(--vert-clair);
+  --bs-btn-hover-border-color: var(--vert-clair);
+  --bs-btn-active-color: var(--txt-noir);
+  --bs-btn-active-bg: var(--vert-fonce);
+  --bs-btn-active-border-color: var(--vert-fonce);
+  font-weight: 600;
+  transition: transform var(--vitesse), background-color var(--vitesse);
+}
+
+/* bouton avec contour vert */
+.btn-contour {
+  --bs-btn-color: var(--vert);
+  --bs-btn-border-color: var(--vert);
+  --bs-btn-hover-color: var(--txt-noir);
+  --bs-btn-hover-bg: var(--vert);
+  --bs-btn-hover-border-color: var(--vert);
+  --bs-btn-active-color: var(--txt-noir);
+  --bs-btn-active-bg: var(--vert-fonce);
+  --bs-btn-active-border-color: var(--vert-fonce);
+  font-weight: 600;
+  transition: transform var(--vitesse), background-color var(--vitesse), color var(--vitesse);
+}
+
+.btn-vert:hover,
+.btn-contour:hover {
+  transform: translateY(-2px);
+}
+
+/* les blocs */
+.bloc {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+/* bloc avec fond plus clair */
+.fond-sombre {
+  background-color: var(--fond-gris);
+  border-top: 1px solid var(--bordure);
+  border-bottom: 1px solid var(--bordure);
+}
+
+/* --- presentation (accueil) --- */
+.presentation {
+  padding-top: 4rem;
+  padding-bottom: 4.5rem;
+  /* petite lumiere verte en haut a droite */
+  background-image: radial-gradient(circle at 85% 15%, rgba(182, 255, 59, 0.1), transparent 45%);
+  background-color: var(--fond-noir);
+}
+
+.gros-nom {
+  font-size: 3.2rem;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.75rem;
+}
+
+.sous-titre {
+  font-size: 1.25rem;
+  color: var(--txt-blanc);
+  margin-bottom: 0.75rem;
+}
+
+.statut-vert {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+  padding: 0.35rem 0.9rem;
+  font-family: var(--police-code);
+  font-size: 0.95rem;
+  color: var(--vert);
+  border: 1px solid var(--vert);
+  border-radius: 2rem;
+}
+
+/* petit rond vert */
+.rond-vert {
+  width: 0.6rem;
+  height: 0.6rem;
+  background-color: var(--vert);
+  border-radius: 50%;
+}
+
+/* école et ville */
+.liste-ecole li {
+  margin-bottom: 0.4rem;
+  color: var(--txt-gris);
+}
+
+.label-vert {
+  display: inline-block;
+  min-width: 7.5rem;
+  margin-right: 0.5rem;
+  font-family: var(--police-code);
+  font-size: 0.8rem;
+  color: var(--vert);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* cadre carré pour la photo */
+.cadre-photo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 20rem;
+  height: 20rem;
+  overflow: hidden;
+  background-color: var(--fond-gris);
+  border: 2px solid var(--bordure);
+  border-radius: var(--arrondi);
+  text-align: center;
+}
+
+/* la photo prend tout le cadre */
+.cadre-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* les cartes de l'accueil */
+.raccourci {
+  background-color: var(--fond-gris);
+  border: 1px solid var(--bordure);
+  border-radius: var(--arrondi);
+  transition: border-color var(--vitesse), transform var(--vitesse), box-shadow var(--vitesse);
+}
+
+/* au survol */
+.raccourci:hover {
+  border-color: var(--vert);
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+.txt-vert {
+  margin-bottom: 0.5rem;
+  font-family: var(--police-code);
+  font-size: 0.8rem;
+  color: var(--vert);
+}
+
+.raccourci .card-title a {
+  color: var(--txt-blanc);
+  text-decoration: none;
+}
+
+.raccourci:hover .card-title a {
+  color: var(--vert);
+}
+
+.raccourci .card-text {
+  color: var(--txt-gris);
+  margin-bottom: 0;
+}
+
+/* contour vert sur toute la carte */
+.raccourci .stretched-link:focus-visible {
+  outline: none;
+}
+
+.raccourci .stretched-link:focus-visible::after {
+  outline: 2px solid var(--vert);
+  outline-offset: 3px;
+  border-radius: var(--arrondi);
+}
+
+/* --- footer --- */
+.bas-page {
+  padding-top: 1.75rem;
+  padding-bottom: 1.75rem;
+  background-color: var(--fond-gris);
+  border-top: 1px solid var(--bordure);
+  color: var(--txt-gris);
+}
+
+.bas-page a {
+  font-family: var(--police-code);
+  text-decoration: none;
+}
+
+.bas-page a:hover {
+  text-decoration: underline;
+}
+
+/* --- autres pages --- */
+
+/* haut de la page */
+.debut-page {
+  padding-top: 3.5rem;
+  padding-bottom: 2.5rem;
+  background-image: radial-gradient(circle at 85% 0%, rgba(182, 255, 59, 0.08), transparent 45%);
+  background-color: var(--fond-noir);
+}
+
+.gros-titre {
+  font-size: 2.4rem;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.75rem;
+}
+
+.txt-debut {
+  max-width: 40rem;
+  margin-bottom: 0;
+  color: var(--txt-gris);
+}
+
+/* carte simple */
+.carte-noire {
+  background-color: var(--fond-gris);
+  border: 1px solid var(--bordure);
+  border-radius: var(--arrondi);
+}
+
+.carte-noire .card-text {
+  color: var(--txt-gris);
+}
+
+/* frise du parcours */
+.frise {
+  padding-left: 1.5rem;
+  border-left: 2px solid var(--bordure);
+}
+
+.etape {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+.etape:last-child {
+  margin-bottom: 0;
+}
+
+/* point vert sur le trait */
+.point-vert {
+  position: absolute;
+  top: 1.4rem;
+  left: calc(-1.5rem - 1px - 0.45rem);
+  width: 0.9rem;
+  height: 0.9rem;
+  background-color: var(--vert);
+  border: 3px solid var(--fond-noir);
+  border-radius: 50%;
+}
+
+/* badges des compétences */
+.badge-vert {
+  display: inline-block;
+  padding: 0.3rem 0.8rem;
+  font-family: var(--police-code);
+  font-size: 0.85rem;
+  color: var(--txt-blanc);
+  background-color: var(--fond-noir);
+  border: 1px solid var(--bordure);
+  border-radius: 2rem;
+}
+
+/* page stages et projets */
+
+/* lieu, durée, objectif... */
+.liste-details {
+  margin-bottom: 0;
+}
+
+.liste-details dt {
+  margin-top: 1rem;
+  font-family: var(--police-code);
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--vert);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.liste-details dt:first-child {
+  margin-top: 0;
+}
+
+.liste-details dd {
+  margin: 0.2rem 0 0;
+  color: var(--txt-gris);
+}
+
+/* tableau des matières */
+.tab-matieres {
+  --bs-table-bg: var(--fond-gris);
+  --bs-table-color: var(--txt-blanc);
+  --bs-table-border-color: var(--bordure);
+  border: 1px solid var(--bordure);
+}
+
+.tab-matieres thead th {
+  font-family: var(--police-code);
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--vert);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  background-color: var(--fond-noir);
+}
+
+.tab-matieres caption {
+  color: var(--txt-gris);
+}
+
+/* page temoignage et contact */
+
+/* citation avec trait vert */
+.temoignage-txt {
+  padding-left: 1.25rem;
+  border-left: 4px solid var(--vert);
+  font-size: 1.2rem;
+  color: var(--txt-blanc);
+}
+
+/* nom sous la citation */
+.signature {
+  margin-top: 1.25rem;
+  padding-left: 1.5rem;
+  font-family: var(--police-code);
+  font-size: 0.9rem;
+  color: var(--txt-gris);
+}
+
+/* petite note */
+.note {
+  --bs-alert-bg: var(--fond-gris);
+  --bs-alert-color: var(--txt-gris);
+  --bs-alert-border-color: var(--bordure);
+  margin-bottom: 1.5rem;
+  font-size: 0.95rem;
+  border-left: 4px solid var(--vert);
+}
+
+/* formulaire */
+.form-contact .form-label {
+  color: var(--txt-blanc);
+  font-weight: 600;
+}
+
+.form-contact .form-control:focus {
+  border-color: var(--vert);
+  box-shadow: 0 0 0 0.15rem rgba(182, 255, 59, 0.25);
+}
+
+/* page quiz */
+
+/* cachée au début, affichée par quiz.js */
+#correction {
+  display: none;
+}
+
+/* une carte par question */
+.question {
+  margin-bottom: 1.25rem;
+  background-color: var(--fond-gris);
+  border: 1px solid var(--bordure);
+  border-radius: var(--arrondi);
+}
+
+/* texte de la question */
+.question-txt {
+  float: none;
+  width: auto;
+  margin-bottom: 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--txt-blanc);
+}
+
+.question-txt code {
+  color: var(--vert);
+}
+
+/* les réponses */
+.question .form-check {
+  margin-bottom: 0.5rem;
+}
+
+.question .form-check-label {
+  color: var(--txt-blanc);
+  cursor: pointer;
+}
+
+/* radio coché en vert */
+.question .form-check-input:checked[type="radio"] {
+  background-color: var(--vert);
+  border-color: var(--vert);
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='2' fill='%23101114'/%3e%3c/svg%3e");
+}
+
+.question .form-check-input:focus {
+  border-color: var(--vert);
+  box-shadow: 0 0 0 0.15rem rgba(182, 255, 59, 0.25);
+}
+
+/* zone du resultat */
+.resultat {
+  background-color: var(--fond-noir);
+  border: 1px solid var(--vert);
+  border-radius: var(--arrondi);
+}
+
+.resultat .form-label {
+  font-family: var(--police-code);
+  font-size: 0.8rem;
+  color: var(--vert);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.resultat .form-control {
+  font-family: var(--police-code);
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--txt-blanc);
+  background-color: var(--fond-gris);
+  border: 1px solid var(--bordure);
+}
+
+/* la correction */
+.liste-corrections li {
+  margin-bottom: 0.9rem;
+  color: var(--txt-gris);
+}
+
+.liste-corrections strong {
+  color: var(--txt-blanc);
+}
+
+/* images des cartes */
+
+/* coins arrondis en haut */
+.carte-noire > .card-img-top {
+  flex-shrink: 0;
+  border-top-left-radius: calc(var(--arrondi) - 1px);
+  border-top-right-radius: calc(var(--arrondi) - 1px);
+}
+
+/* carte avec image a gauche */
+.carte-large {
+  overflow: hidden;
+}
+
+/* --- responsive --- */
+
+/* tablette */
+@media only screen and (max-width: 991px) {
+  .presentation {
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .gros-nom {
+    font-size: 2.6rem;
+  }
+
+  .bloc {
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+}
+
+/* telephone */
+@media only screen and (max-width: 767px) {
+  .presentation {
+    padding-top: 1.5rem;
+    padding-bottom: 2.5rem;
+  }
+
+  /* moins d'espace entre la photo et le texte */
+  .presentation .row {
+    --bs-gutter-y: 1.25rem;
+  }
+
+  .cadre-photo {
+    width: 160px;
+    height: 160px;
+  }
+}
+
+/* petit telephone */
+@media only screen and (max-width: 600px) {
+  .gros-nom {
+    font-size: 2.1rem;
+  }
+
+  .debut-page {
+    padding-top: 2rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .gros-titre {
+    font-size: 1.9rem;
+  }
+
+  .sous-titre {
+    font-size: 1.1rem;
+  }
+
+  .statut-vert {
+    font-size: 0.85rem;
+  }
+
+  .label-vert {
+    display: block;
+    min-width: 0;
+    margin-bottom: 0.1rem;
+  }
+
+  .titre-trait {
+    font-size: 1.6rem;
+  }
+}
+
+/* pas d'animation si c'est désactivé sur le pc */
+@media (prefers-reduced-motion: reduce) {
+
+  .btn-vert,
+  .btn-contour,
+  .raccourci {
+    transition: none;
+  }
+
+  .btn-vert:hover,
+  .btn-contour:hover,
+  .raccourci:hover {
+    transform: none;
+  }
+}

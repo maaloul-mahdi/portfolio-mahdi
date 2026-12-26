@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<!-- theme sombre -->
+<html lang="fr" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Mahdi Maaloul</title>
+  <meta name="description" content="Contacter Mahdi Maaloul : formulaire de contact, adresse email et profil LinkedIn.">
+
+  <!-- bootstrap -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous">
+
+  <!-- mon css (toujours apres bootstrap) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- lien pour aller au contenu (clavier) -->
+  <a class="aller-contenu" href="#contenu">Aller au contenu principal</a>
+
+  <!-- navbar -->
+  <header>
+    <nav class="navbar navbar-expand-xl sticky-top menu-noir" data-bs-theme="dark" aria-label="Navigation principale">
+      <div class="container-xl">
+
+        <a class="navbar-brand nom-site" href="index.html">
+          <span class="signe-vert" aria-hidden="true">&gt;_</span> Mahdi Maaloul
+        </a>
+
+        <!-- bouton menu mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+          aria-expanded="false" aria-label="Afficher ou masquer le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- liens -->
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-xl-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+            <li class="nav-item"><a class="nav-link" href="stages.html">Stages</a></li>
+            <li class="nav-item"><a class="nav-link" href="evenements.html">Événements</a></li>
+            <li class="nav-item"><a class="nav-link" href="matieres.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+            <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage IIT</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+
+    <!-- titre de la page -->
+    <section class="debut-page" aria-labelledby="titre-page">
+      <div class="container-xl">
+        <p class="mini-titre-vert mb-2">// contact</p>
+        <h1 id="titre-page" class="gros-titre">Contact</h1>
+        <p class="txt-debut">Une question, une proposition de stage ? Écrivez-moi.</p>
+      </div>
+    </section>
+
+    <!-- formulaire + coordonnées -->
+    <section class="bloc pt-0" aria-labelledby="titre-formulaire">
+      <div class="container-xl">
+        <div class="row g-5">
+
+          <!-- formulaire -->
+          <div class="col-lg-7">
+            <p class="mini-titre-vert mb-2">// message</p>
+            <h2 id="titre-formulaire" class="titre-trait">Envoyer un message</h2>
+
+            <!-- info envoi gmail -->
+            <div class="alert note" role="note">
+              En cliquant sur Envoyer, Gmail s'ouvre dans un nouvel onglet avec votre message prêt à partir :
+              il ne reste qu'à cliquer sur Envoyer dans Gmail.
+              Vous pouvez aussi m'écrire directement à maaloulmahdi52@gmail.com.
+            </div>
+
+            <div class="card carte-noire">
+              <div class="card-body p-4">
+                <!-- get ajoute les champs a l'adresse de gmail, target="_blank" ouvre un nouvel onglet
+                     su = objet du mail, body = contenu -->
+                <form id="formContact" class="form-contact" action="https://mail.google.com/mail/" method="get" target="_blank">
+
+                  <!-- champs cachés pour gmail -->
+                  <input type="hidden" name="view" value="cm">
+                  <input type="hidden" name="fs" value="1">
+                  <input type="hidden" name="to" value="maaloulmahdi52@gmail.com">
+                  <input type="hidden" name="body" id="corps">
+
+                  <div class="mb-3">
+                    <label for="nom" class="form-label">Nom</label>
+                    <input type="text" class="form-control" id="nom" required>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" required>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="sujet" class="form-label">Sujet</label>
+                    <input type="text" class="form-control" id="sujet" name="su" required>
+                  </div>
+
+                  <div class="mb-3">
+                    <label for="message" class="form-label">Message</label>
+                    <textarea class="form-control" id="message" rows="6" required></textarea>
+                  </div>
+
+                  <div class="d-grid d-sm-flex gap-3">
+                    <button type="submit" id="btnEnvoyer" class="btn btn-vert">Envoyer</button>
+                    <button type="reset" class="btn btn-contour">Effacer</button>
+                  </div>
+
+                </form>
+              </div>
+            </div>
+          </div>
+
+          <!-- mes coordonnées -->
+          <aside class="col-lg-5" aria-labelledby="titre-coordonnees">
+            <p class="mini-titre-vert mb-2">// coordonnées</p>
+            <h2 id="titre-coordonnees" class="titre-trait">Coordonnées</h2>
+
+            <div class="card carte-noire">
+              <div class="card-body p-4">
+                <dl class="liste-details">
+                  <dt>Email</dt>
+                  <dd><a href="mailto:maaloulmahdi52@gmail.com">maaloulmahdi52@gmail.com</a></dd>
+                  <dt>LinkedIn</dt>
+                  <dd>
+                    <a href="https://www.linkedin.com/in/mahdi-maaloul-049921390"
+                      target="_blank" rel="noopener noreferrer">linkedin.com/in/mahdi-maaloul-049921390</a>
+                  </dd>
+                  <dt>Localisation</dt>
+                  <dd>Sfax, Tunisie</dd>
+                </dl>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer class="bas-page">
+    <div class="container-xl">
+      <div class="row align-items-center gy-2">
+        <div class="col-md-6">
+          <p class="mb-0"><strong>Mahdi Maaloul</strong> · Sfax, Tunisie · 2026</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a href="https://www.linkedin.com/in/mahdi-maaloul-049921390"
+            target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- js de bootstrap -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+  <!-- mon script -->
+  <script src="js/contact.js"></script>
+</body>
+
+</html>

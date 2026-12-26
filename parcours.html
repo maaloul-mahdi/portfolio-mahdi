@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<!-- theme sombre -->
+<html lang="fr" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Parcours académique | Mahdi Maaloul</title>
+  <meta name="description" content="Parcours académique de Mahdi Maaloul : cycle ingénieur en informatique à l'IIT, licence en Génie logiciel et systèmes d'information, baccalauréat en sciences techniques et formations complémentaires.">
+
+  <!-- bootstrap -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous">
+
+  <!-- mon css (toujours apres bootstrap) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- lien pour aller au contenu (clavier) -->
+  <a class="aller-contenu" href="#contenu">Aller au contenu principal</a>
+
+  <!-- navbar -->
+  <header>
+    <nav class="navbar navbar-expand-xl sticky-top menu-noir" data-bs-theme="dark" aria-label="Navigation principale">
+      <div class="container-xl">
+
+        <a class="navbar-brand nom-site" href="index.html">
+          <span class="signe-vert" aria-hidden="true">&gt;_</span> Mahdi Maaloul
+        </a>
+
+        <!-- bouton menu mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+          aria-expanded="false" aria-label="Afficher ou masquer le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- liens -->
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-xl-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="parcours.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link" href="competences.html">Compétences</a></li>
+            <li class="nav-item"><a class="nav-link" href="stages.html">Stages</a></li>
+            <li class="nav-item"><a class="nav-link" href="evenements.html">Événements</a></li>
+            <li class="nav-item"><a class="nav-link" href="matieres.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+            <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage IIT</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+
+    <!-- titre de la page -->
+    <section class="debut-page" aria-labelledby="titre-page">
+      <div class="container-xl">
+        <p class="mini-titre-vert mb-2">// parcours</p>
+        <h1 id="titre-page" class="gros-titre">Parcours académique</h1>
+        <p class="txt-debut">Mon cursus et mes formations, du plus récent au plus ancien.</p>
+      </div>
+    </section>
+
+    <!-- frise du parcours -->
+    <section class="bloc pt-0" aria-labelledby="titre-chronologie">
+      <div class="container-xl">
+        <p class="mini-titre-vert mb-2">// chronologie</p>
+        <h2 id="titre-chronologie" class="titre-trait">Cursus</h2>
+
+        <div class="frise">
+
+          <!-- cycle ingénieur -->
+          <article class="etape">
+            <span class="point-vert" aria-hidden="true"></span>
+            <div class="card carte-noire">
+              <div class="card-body">
+                <p class="txt-vert">2026 – aujourd'hui</p>
+                <h3 class="card-title h5">Cycle ingénieur en informatique, 1ère année</h3>
+                <p class="card-text mb-0">IIT – Institut International de Technologie</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- licence -->
+          <article class="etape">
+            <span class="point-vert" aria-hidden="true"></span>
+            <div class="card carte-noire">
+              <div class="card-body">
+                <p class="txt-vert">2023 – 2026</p>
+                <h3 class="card-title h5">Licence Génie logiciel et systèmes d'information</h3>
+                <p class="card-text mb-0">IIT – Université Nord-Américaine Privée</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- bac -->
+          <article class="etape">
+            <span class="point-vert" aria-hidden="true"></span>
+            <div class="card carte-noire">
+              <div class="card-body">
+                <p class="txt-vert">2022 – 2023</p>
+                <h3 class="card-title h5">Baccalauréat en sciences techniques</h3>
+                <p class="card-text mb-0">Lycée Gremda</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- autres formations -->
+    <section class="bloc fond-sombre" aria-labelledby="titre-complementaires">
+      <div class="container-xl">
+        <p class="mini-titre-vert mb-2">// formations complémentaires</p>
+        <h2 id="titre-complementaires" class="titre-trait">Formations complémentaires</h2>
+
+        <div class="row">
+          <div class="col-lg-8">
+            <article class="card carte-noire">
+              <div class="card-body">
+                <p class="txt-vert">2024 // python</p>
+                <h3 class="card-title h5">Deux formations Python</h3>
+                <p class="card-text mb-3">Centre 2S Academy</p>
+                <p class="card-text mb-2">Thèmes abordés :</p>
+                <ul class="card-text mb-0">
+                  <li>Apprentissage du langage Python</li>
+                  <li>Data wrangling</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer class="bas-page">
+    <div class="container-xl">
+      <div class="row align-items-center gy-2">
+        <div class="col-md-6">
+          <p class="mb-0"><strong>Mahdi Maaloul</strong> · Sfax, Tunisie · 2026</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a href="https://www.linkedin.com/in/mahdi-maaloul-049921390"
+            target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- js de bootstrap -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>

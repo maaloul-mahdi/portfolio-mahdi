@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<!-- theme sombre -->
+<html lang="fr" data-bs-theme="dark">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compétences | Mahdi Maaloul</title>
+  <meta name="description" content="Compétences informatiques de Mahdi Maaloul : analyse de données et BI, développement, IA et outils, langues.">
+
+  <!-- bootstrap -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+    crossorigin="anonymous">
+
+  <!-- mon css (toujours apres bootstrap) -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- lien pour aller au contenu (clavier) -->
+  <a class="aller-contenu" href="#contenu">Aller au contenu principal</a>
+
+  <!-- navbar -->
+  <header>
+    <nav class="navbar navbar-expand-xl sticky-top menu-noir" data-bs-theme="dark" aria-label="Navigation principale">
+      <div class="container-xl">
+
+        <a class="navbar-brand nom-site" href="index.html">
+          <span class="signe-vert" aria-hidden="true">&gt;_</span> Mahdi Maaloul
+        </a>
+
+        <!-- bouton menu mobile -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#menuPrincipal" aria-controls="menuPrincipal"
+          aria-expanded="false" aria-label="Afficher ou masquer le menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- liens -->
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-xl-0">
+            <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+            <li class="nav-item"><a class="nav-link" href="parcours.html">Parcours</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="competences.html">Compétences</a></li>
+            <li class="nav-item"><a class="nav-link" href="stages.html">Stages</a></li>
+            <li class="nav-item"><a class="nav-link" href="evenements.html">Événements</a></li>
+            <li class="nav-item"><a class="nav-link" href="matieres.html">Projets</a></li>
+            <li class="nav-item"><a class="nav-link" href="passions.html">Passions</a></li>
+            <li class="nav-item"><a class="nav-link" href="quiz.html">Quiz</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="temoignage.html">Témoignage IIT</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <main id="contenu">
+
+    <!-- titre de la page -->
+    <section class="debut-page" aria-labelledby="titre-page">
+      <div class="container-xl">
+        <p class="mini-titre-vert mb-2">// compétences</p>
+        <h1 id="titre-page" class="gros-titre">Compétences</h1>
+        <p class="txt-debut">Mes compétences techniques, regroupées par catégorie.</p>
+      </div>
+    </section>
+
+    <!-- competences techniques -->
+    <section class="bloc pt-0" aria-labelledby="titre-techniques">
+      <div class="container-xl">
+        <p class="mini-titre-vert mb-2">// technique</p>
+        <h2 id="titre-techniques" class="titre-trait">Compétences techniques</h2>
+
+        <div class="row row-cols-1 row-cols-lg-3 g-4">
+
+          <div class="col">
+            <article class="card carte-noire h-100">
+              <div class="card-body">
+                <p class="txt-vert">01 // données</p>
+                <h3 class="card-title h5 mb-3">Analyse de données et BI</h3>
+                <ul class="d-flex flex-wrap gap-2 list-unstyled mb-0">
+                  <li class="badge-vert">SQL (SQL Server)</li>
+                  <li class="badge-vert">Power BI</li>
+                  <li class="badge-vert">Talend (ETL)</li>
+                  <li class="badge-vert">Python (data wrangling)</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card carte-noire h-100">
+              <div class="card-body">
+                <p class="txt-vert">02 // développement</p>
+                <h3 class="card-title h5 mb-3">Développement</h3>
+                <ul class="d-flex flex-wrap gap-2 list-unstyled mb-0">
+                  <li class="badge-vert">Python</li>
+                  <li class="badge-vert">Java</li>
+                  <li class="badge-vert">C++</li>
+                  <li class="badge-vert">C#</li>
+                  <li class="badge-vert">HTML / CSS / JS</li>
+                  <li class="badge-vert">PHP</li>
+                  <li class="badge-vert">React</li>
+                  <li class="badge-vert">FastAPI</li>
+                  <li class="badge-vert">Spring Boot</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+          <div class="col">
+            <article class="card carte-noire h-100">
+              <div class="card-body">
+                <p class="txt-vert">03 // ia</p>
+                <h3 class="card-title h5 mb-3">IA et outils</h3>
+                <ul class="d-flex flex-wrap gap-2 list-unstyled mb-0">
+                  <li class="badge-vert">RAG</li>
+                  <li class="badge-vert">LLM (Gemini)</li>
+                  <li class="badge-vert">ChromaDB</li>
+                  <li class="badge-vert">Git</li>
+                  <li class="badge-vert">Docker</li>
+                  <li class="badge-vert">IA générative</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- langues -->
+    <section class="bloc fond-sombre" aria-labelledby="titre-langues">
+      <div class="container-xl">
+        <p class="mini-titre-vert mb-2">// langues</p>
+        <h2 id="titre-langues" class="titre-trait">Langues</h2>
+
+        <div class="row">
+          <div class="col-md-6">
+            <article class="card carte-noire h-100">
+              <div class="card-body">
+                <p class="txt-vert">04 // langues</p>
+                <h3 class="card-title h5 mb-3">Langues parlées</h3>
+                <ul class="d-flex flex-wrap gap-2 list-unstyled mb-0">
+                  <li class="badge-vert">Anglais · B2</li>
+                  <li class="badge-vert">Français · B2</li>
+                  <li class="badge-vert">Arabe · Langue maternelle</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer class="bas-page">
+    <div class="container-xl">
+      <div class="row align-items-center gy-2">
+        <div class="col-md-6">
+          <p class="mb-0"><strong>Mahdi Maaloul</strong> · Sfax, Tunisie · 2026</p>
+        </div>
+        <div class="col-md-6 text-md-end">
+          <a href="https://www.linkedin.com/in/mahdi-maaloul-049921390"
+            target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- js de bootstrap -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
